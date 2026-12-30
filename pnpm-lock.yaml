@@ -1270,7 +1270,7 @@ packages:
     engines: {node: '>=14'}
 
   form-data@4.0.2:
-    resolution: {integrity: sha512-hGfm/slu0ZabnNt4oaRZ6uREyfCj6P4fT/n6A1rGV+Z0VdGXjfOhVUpkn6qVQONHGIFwmveGXyDs75+nr6FM8w==}
+    resolution: {integrity: sha512-Ixadnfrthwxn3/ub3lmv3IwttWzmWWXRD4oVvXJCMhbjjxPvNh6GI7qpEPO7MAbnv7YnKXkIVww24psZ2zXTzw==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.2/91362320-4f2d-4a2f-8c1d-7dc22f6c00a4/926d493f-5bfb-4d75-befa-c0a7641def7c/form-data-4.0.2.tgz}
     engines: {node: '>= 6'}
 
   fs-extra@8.1.0:
@@ -1368,7 +1368,7 @@ packages:
     resolution: {integrity: sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==}
 
   handlebars@4.7.8:
-    resolution: {integrity: sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==}
+    resolution: {integrity: sha512-87LM32LWk1edu2oT+uXXOprZFhd2YovLbsfLx00xa9KGeIOu7b2PhpjSUc+MYhleU5BNtNxmvUVxGr64FjV6ng==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/6245907f-3d6b-49d6-adc7-bc156dfe9ae0/00596017-dba3-4cc1-a0f9-106d4741b13e/handlebars-4.7.8.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
